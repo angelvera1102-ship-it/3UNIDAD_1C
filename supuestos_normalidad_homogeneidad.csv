@@ -1,0 +1,4 @@
+"Variable","Shapiro_W","Shapiro_p","Normalidad_OK","Levene_F","Levene_p","Homogeneidad_OK"
+"G(%)",0.9726,0.9362,TRUE,0.8889,0.4872,TRUE
+"ap(cm)",0.9452,0.5685,TRUE,0.7018,0.577,TRUE
+"lr(cm)",0.9435,0.5451,TRUE,0.1905,0.9,TRUE
